@@ -1,0 +1,7 @@
+Similar to Stadia, Geforce Now, Luna, this will be a cloud-gaming service. But it's DIY - users can host their own gaming servers on AWS via this open source project.
+
+Geforce Now (GFN) and the others have a monthly lock-in cost, a limited library, and no VR support. VR support in particular is a huge need (the main selling point of this project), and is doable by installing [Virtual Desktop](https://www.vrdesktop.net/) on the cloud server. For library, users will just log into their own Steam, GOG, etc accounts on the remote server, then use [Parsec](https://parsec.app/) to stream. Note, the AMI we're using comes installed with [NiceDCV](https://aws.amazon.com/hpc/dcv/), but DCV sucks and Parsec is much better.
+
+The service spins up an EC2 (Elastic Cloud Service) server on AWS. That EC2's GPU is the [g5.2xlarge](https://aws.amazon.com/ec2/instance-types/g5/) (roughly an Nvidia 3080). The AMI (Amazon Machine Image) it uses is the NiceDCV-Windows-G5 AMI.
+
+This project currently uses [Terraform](https://www.terraform.io/) to create all the above; but we'll be switching to AWS's [CDK](https://docs.aws.amazon.com/cdk/v2/guide/home.html) to gain a bit more control and consistency, as well as to tie into the other parts of the web service we'll be building via [Serverless Stack](https://serverless-stack.com/).
