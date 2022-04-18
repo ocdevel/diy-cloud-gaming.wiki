@@ -25,3 +25,23 @@ For these miscellaneous features, we'll be using [Lambda](https://aws.amazon.com
 The simple server stuff (Lambda, React, DynamoDB, etc) SST will handle on our behalf. For the more complex stuff, we'll use CDK. SST is just a simplicity-wrapper on CDK, so once it's time to do heavy-lifting we're not actually switching languages, we're just diving deeper. Again, **SST is CDK** - just a simplicity wrapper. 
 
 The current codebase uses [Terraform](https://www.terraform.io/). Terraform is fantastic, but it limits the flexibility for certain things we'll need (I'll explain later) where CDK provides more programmatic flexibility. Plus, since CDK is JavaScript (TypeScript) and SST uses CDK, this adds way more consistency so there's not a million frameworks.
+
+---
+
+### Nuances
+
+There are lots of technical gotchas to keep in mind.
+
+#### G/V Quotas
+
+`g5.2xlarge` instances aren't available to use for new accounts. Users need to reach out to AWS sales, have an annoying conversation to them proving they want to use these instances for legitimate use, that they're following security best-practices, etc. The reason is (1) AWS has a limited supply of these GPU EC2 instances, and they wanna make sure it goes to businesses, not individuals (they need money after all). And (2) people who don't follow best security practices (like [MFA](https://aws.amazon.com/iam/features/mfa/)) are easily hacked. Then hackers spin up `g5.2xlarge` instances for crypto-mining, drain the user's bank account (as AWS charges), and AWS ends up fronting some responsibility. So they're very strict.
+
+This is another reason our "convenience fee" will be great. Users need to request & prove for a quota; we'll already have done that for `x` amount of servers in `y` regions in advance.
+
+#### EBS Costs
+
+A running EC2 instance is expensive, so we need to make it clear they should shut down their server when they're not gaming. Better yet, we should have a browser tab open (which they need anyway to click "Start", show Windows password and instructions, etc) - and when that tab gets closed or is idle for 3 hours or something, we should auto-shutdown the instance. That's something we need to build. 
+
+Well that's not enough. A shut-down EC2 instance doesn't get charged, but it's hard-drive does. So a 1TB [EBS](https://aws.amazon.com/ebs/) (Elastic Block Store, just an AWS hard-drive) that's idle with software installed on it still gets charged. Mine was about $3/day. So what we need to do is take Snapshots of the EBS volume, then actually delete the server completely. Then when they click "Start" next time, it will create a new server from scratch from that backup.
+
+This is a pain in the ass. But it does have a benefit: users can have multiple servers (say for their friends in different locations) running from those backups, not just a single EC2 instance.
