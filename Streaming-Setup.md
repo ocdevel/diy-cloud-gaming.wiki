@@ -8,6 +8,8 @@ So instead, I recommend using Steam Remote Play. This sets Steam up on Windows a
 
 ## VR
 
+[Update 2022-04-20] I can't get Oculus software to install anymore. I wonder if they've added checks in Oculus Setup to see if you're on Windows Server, to prevent personal streaming? They seem to be fighting against it, in some locations I've seen. I can still use Virtual Desktop to stream SteamVR games, which is great. Just can't play my Oculus games (Asgard's Wrath, Lone Echo, etc)
+
 The original tutorial used Oculus Link cable. You don't need it! Virtual Desktop allows wireless remote access. NiceDCV's whole USB filter string setup is such a pain in the ass, that this fact will reduce the tech requirements of that tutorial by half.
 
 * Download / install [Oculus](https://www.oculus.com/setup/). Logging in through Facebook is really hard in this setup, Facebook detects malicious. It puts you through an account-verify infinite loop, and will lock you out if you try that loop too much. I recommend: in Chrome, do a reset-password on Facebook. Go through the password-completion steps *on Windows Server*, not localhost (though you may need to verify some stuff on localhost). 
