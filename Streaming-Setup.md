@@ -10,7 +10,7 @@ If you want to play other games (GOG, Epic, etc) - use [Parsec](https://parsec.a
 
 ## VR
 
-[Update 2022-04-20] I can't get Oculus software to install anymore. I wonder if they've added checks in Oculus Setup to see if you're on Windows Server, to prevent personal streaming? They seem to be fighting against it, in some locations I've seen. I can still use Virtual Desktop to stream SteamVR games, which is great. Just can't play my Oculus games (Asgard's Wrath, Lone Echo, etc)
+[Update 2022-04-20] I can't get Oculus software to install anymore, it says "can't reach service oculus service" no matter what I do (restarts, repair, firewall, etc). Give [this post](https://appuals.com/fix-cant-reach-oculus-runtime-service/#:~:text=The%20error%20message%20%E2%80%9CCan't,some%20settings%20on%20your%20computer.) a shot if you wanna try figuring it out. I wonder if they've added checks in Oculus Setup to see if you're on Windows Server, to prevent personal streaming? They seem to be fighting against it, in some posts I've seen. I can still use Virtual Desktop to stream SteamVR games, which is great. Just can't play my Oculus games (Asgard's Wrath, Lone Echo, etc)
 
 The original tutorial used Oculus Link cable. You don't need it! Virtual Desktop allows wireless remote access. NiceDCV's whole USB filter string setup is such a pain in the ass, that this fact will reduce the tech requirements of that tutorial by half.
 
