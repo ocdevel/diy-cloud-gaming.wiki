@@ -4,7 +4,9 @@ We'll use 3 remoting apps instead. Remote Desktop just for Windows maintenance s
 
 ## Pancake Games
 
-So instead, I recommend using Steam Remote Play. This sets Steam up on Windows as a server, then you can download the Steam Remote Play client to any of your devices (Mac, PC, web, mobile, etc). Then play from there.
+If you're just playing Steam games, you don't need extra software - Steam has "Steam Remote Play" built in. Run it on the Windows Server, and connect to it on your home device (Mac, PC, web, mobile, etc).
+
+If you want to play other games (GOG, Epic, etc) - use [Parsec](https://parsec.app/). If you get serious about pancake gaming, you may want Parsec anyway; there seems to be more effort on that project than on Steam Remote Play; but do your own research on latency, quality, etc.
 
 ## VR
 
