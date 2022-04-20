@@ -14,7 +14,8 @@ If you want to play other games (GOG, Epic, etc) - use [Parsec](https://parsec.a
 
 The original tutorial used Oculus Link cable. You don't need it! Virtual Desktop allows wireless remote access. NiceDCV's whole USB filter string setup is such a pain in the ass, that this fact will reduce the tech requirements of that tutorial by half.
 
-* Download / install [Oculus](https://www.oculus.com/setup/). Logging in through Facebook is really hard in this setup, Facebook detects malicious. It puts you through an account-verify infinite loop, and will lock you out if you try that loop too much. I recommend: in Chrome, do a reset-password on Facebook. Go through the password-completion steps *on Windows Server*, not localhost (though you may need to verify some stuff on localhost). 
+* Download / install [Oculus](https://www.oculus.com/rift/setup/). Note, it's easier to log into Facebook if you setup [MFA](https://www.facebook.com/help/148233965247823) first. Otherwise you may get stuck in a verification infinite loop.
+  * Virtual Desktop need's Oculus installed (for drivers?) even if you don't use it yourself.
 * Steam. Install, then inside Steam install SteamVR. 
 * [Virtual Desktop Streamer App](https://www.vrdesktop.net/). Not VD from Steam library, use this website.
   * On Quest, buy/install Virtual Desktop. It's like $10.
