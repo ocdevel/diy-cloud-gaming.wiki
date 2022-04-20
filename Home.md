@@ -24,6 +24,7 @@ Open `Server Manager` on Windows
       1. Checkbox Wireless LAN Service feature
    1. Click Next to move to the end to install the feature
 1. Reboot the EC2 instance in order to complete the installation of the new feature.
+1. After the reboot, revisit Server Manager → Roles and Features. I think you just need to visit that page and click close, it doesn't finalize installation until you go back there.
 
 Download everything; eg Chrome, Steam, etc. Don
 
