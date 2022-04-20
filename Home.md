@@ -11,7 +11,7 @@ This terraform module provisions a gaming PC in AWS. You can then use that for c
 1. Edit `terraform.tfvars` with any edits you want. The documentation for all these variables is in `variables.tf`, read through that!
 1. `terraform init; terraform apply`. Review the modifications, `yes`. This will take a long time because it's waiting for infrastructure > EC2 instance > boot up > password available for decrypt.
 
-It will output your login credentials to your new Windows PC. Use [Remote Desktop (RDP)](https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c) to log in. Enter the connection info outputed from Terraform in terminal (IP, Administrator, Password). [Note: Nice DCV woes](https://github.com/ocdevel/diy-cloud-gaming/wiki/Notes#nicedcv-woes)
+It will output your login credentials to your new Windows PC. Use [DCV Viewer](https://download.nice-dcv.com/) to log in. Enter the connection info output from Terraform in terminal (IP, Administrator, Password). [Note: Nice DCV woes](https://github.com/ocdevel/diy-cloud-gaming/wiki/Notes#nicedcv-woes)
 
 ## On Windows Server (through RDP)
 
