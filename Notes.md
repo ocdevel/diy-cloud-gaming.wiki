@@ -25,9 +25,9 @@ Setup [AWS](https://aws.amazon.com/).
 
 ## NiceDCV woes
 
-[NiceDCV](https://download.nice-dcv.com/) is nothing more than a remote desktop protocol for high-performance computing (eg gaming), built by AWS. It's a "competitor" to Windows Remote Desktop, or Parsect, etc. It's good for pancake gaming, but it has lots of bugs. I find the mouse is a pain to work with. They have "relative mouse position" option in DCV, but I can't get it working. .
+[NiceDCV](https://download.nice-dcv.com/) a remote desktop protocol for high-performance computing (eg gaming), built by AWS. It's a "competitor" to Parsec, and I recommend the latter for your actual gaming, because DCV has *lots* of bugs. I find the mouse is a pain to work with. They have "relative mouse position" option in DCV, but I can't get it working. The display resolution never sticks, so you'll often find yourself scrolling the app window side/bottom bars to access Windows features.
 
-So why all the "NiceDCV" in this tutorial? The Nice team created AMIs with Nvidia gaming driver pre-installed, per the original tutorial. The reason they pushed Nice here is, unlike Remote Desktop, it supports USB pass-through for Quest Link - but you won't be using Quest Link, you'll use VD's wireless remote PC. So again, skip the USB stuff in that tutorial.
+Unfortunately you're stuck with DCV until you get everything setup, because Oculus looks for Remote Desktop and refuses to install if you're using it (to prevent projects like this). So use DCV just for setup, then Virtual Desktop or Parsec for actual gaming.
 
 ## IE Enhanced Security
 
