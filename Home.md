@@ -2,7 +2,7 @@
 
 Stadia, Luna, GeForce now? Limited libraries. Plus you have your own on Steam, GOG, etc. Monthly lock-in prices, this solution lets you pay by the hour of play. Read more [justification here](./docs/why-diy.md)
 
-This terraform module provisions a gaming PC in AWS. You can then use that for cloud-gaming, both traditional or VR (Quest 2). [Notes: Original blog post](./docs/notes.md#original-blog-post).
+This terraform module provisions a gaming PC in AWS. You can then use that for cloud-gaming, both traditional or VR (Quest 2). [Notes: Original blog post](/wiki/Notes#original-blog-post).
 
 ## On localhost (Mac, PC, whatever)
 
