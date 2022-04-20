@@ -1,6 +1,6 @@
 [Original guide](https://aws.amazon.com/blogs/gametech/enabling-quest-2-ar-vr-on-ec2-with-nice-dcv/). Ignore, we're doing things different. 
 
-We'll use 3 remoting apps instead. Remote Desktop just for Windows maintenance stuff (eg, getting everything setup); Parsec for pancake gaming (traditional games); and Virtual Desktop for VR streaming. Note, we're [not using NiceDCV](https://github.com/ocdevel/diy-cloud-gaming/wiki/Notes#nicedcv-woes)
+We'll use 3 remoting apps. DCV Viewer just for Windows maintenance stuff (eg, getting everything setup); Parsec for pancake gaming (traditional games); and Virtual Desktop for VR streaming. [Notes: NiceDCV woes](https://github.com/ocdevel/diy-cloud-gaming/wiki/Notes#nicedcv-woes)
 
 ## Pancake Games
 
